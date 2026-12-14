@@ -80,11 +80,77 @@ It has the same element and attributes requirements as tiny.js:
 
 ! Note: Don't forget to include "type="module"" when using ES module imports. 
 
+# web.js
+
+- "web.js" is designed to make HTML elements shorten and more usable.
+- It only contains several elements for now.
+- This includes <text>,<part>,<layer>,<timer>,<prompt>, and <sheet>.
+
+* Example
+
+HTML + CSS:
+
+<h1 style="color:black">Hello</h1>
+
+With web.js:
+
+<text txtcol="black">Hello</text>
+
+? How to import web.js
+
+Simply doing this:
+
+<script src="./your_path_here/web.js"></script>
+
+! Note: web.js is already ready, you don't need to connect it with other JavaScript to execute.
+
+# animatiny.js
+
+- animatiny.js is built for CSS animation but animating inside JavaScript.
+- It only has limited but clean sytanx to be used directly.
+- by using keyframes(), you could control the CSS animation more neat and not much chaotic.
+
+* Example
+
+CSS:
+
+@keyframes box {
+    from { left: 100px },
+    to { left: 0px }
+}
+
+With animatiny.js:
+
+const animId = at.keyframes(box, [
+    { left: "100px" },
+    { left: "0px" }
+]);
+
+at.play(animId);
+
+- animatiny.js already have an built-in play(), playing it automatically
+
+? How to import animatiny.js
+
+By doing:
+
+import at from "./your_path_here/animatiny.js";
+
+? How to connect your JavaScript file to HTML
+
+It has the same element and attributes requirements as tiny.js and stiler.js:
+
+<script type="module" src="your_path_here"></script>
+
+! Note: Don't forget to include "type="module"" when using ES module imports. 
+! Note: animatiny.js wasn't fully tested, you might encounter weird bugs that wasn't suppose to be there.
+
 # Current Languages Available
 
-• tiny.js - public
-• stiler.js - public
-• web.js - in-dev
+• tiny.js - published
+• stiler.js - published
+• web.js - punished
+• animatiny.js - published
 • tiny.ts - planning
 • tinpy - planning
 • tinyc - planning
