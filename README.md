@@ -149,7 +149,7 @@ It has the same element and attributes requirements as tiny.js and stiler.js:
 
 • tiny.js - published
 • stiler.js - published
-• web.js - punished
+• web.js - published
 • animatiny.js - published
 • tiny.ts - planning
 • tinpy - planning
