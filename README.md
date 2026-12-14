@@ -107,7 +107,7 @@ Simply doing this:
 # animatiny.js
 
 - animatiny.js is built for CSS animation but animating inside JavaScript.
-- It only has limited but clean sytanx to be used directly.
+- It only has limited but clean syntax to be used directly.
 - by using keyframes(), you could control the CSS animation more neat and not much chaotic.
 
 * Example
@@ -159,4 +159,4 @@ It has the same element and attributes requirements as tiny.js and stiler.js:
 • shophp - planning
 • shava - planning
 
-For sytanx help, you can download the language on tinext you want to learn on the "tinyhelp" directory. 
+For syntax help, you can download the language on tinext you want to learn on the "tinyhelp" directory. 
